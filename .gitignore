@@ -1,0 +1,51 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / pip share data (installed into project root by mistake)
+share/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large model files (>100MB - GitHub limit)
+models/random_forest.joblib
+
+# Raw dataset files (public Olist dataset - download separately)
+data/raw/
+
+# Generated processed data (recreated by running main.py)
+data/processed/
+
+# Duplicate / temp files
+"main (1).py"
+"pyvenv (1).cfg"
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
